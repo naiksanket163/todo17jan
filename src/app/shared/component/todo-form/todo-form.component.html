@@ -1,0 +1,14 @@
+<div class="card mt-4">
+    <div class="card-body">
+        <form #todoForm="ngForm" (ngSubmit)="ontodoAdd()">
+            <div class="form-group">
+                <label for="todoItem"><strong>Todo Form</strong></label>
+                <input required ngModel name="todoItem" #todoItem="ngModel" type="text" class="form-control">
+            </div>
+
+            <button *ngIf="!isInEditMode" class="btn btn-block btn-primary">Add todos</button>
+            <button (click)="onUpdate()" *ngIf="isInEditMode" class="btn btn-block btn-danger">Update todos</button>
+
+        </form>
+    </div>
+</div>

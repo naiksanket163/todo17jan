@@ -1,0 +1,15 @@
+
+
+<ul class="list-group ">
+    <li *ngFor="let todo of todoData"
+    class="list-group-item d-flex justify-content-between">
+    <strong>{{todo.todoItem}}</strong>
+    <div>
+        <button (click)="onEdit(todo)" class="btn btn-primary">Edit</button>
+        <button (click)="onRemove(todo)" class="btn btn-danger ml-2">Remove</button>
+        </div>
+    
+    </li>
+
+
+</ul>
